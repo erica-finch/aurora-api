@@ -25,7 +25,7 @@ CSV of records in UTF8 format structured for DSpace ingest.
 
 ### inspect_submission_structure.py 
 
-Not part of the workflow. This script was used to test and map how the submission form is structured. It may be useful for trouble shooting any errors that arise in the future, especially if the submission form changes. 
+Not part of the workflow, except for the fact that functions that make the workflow work live in this script. This purpose of this script was used to test and map how the submission form is structured. It may be useful for trouble shooting any errors that arise in the future, especially if the submission form changes. 
 
 ### dspace_auth.py 
 
