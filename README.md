@@ -1,5 +1,5 @@
 # aurora-api
-workflows for ingesting and updating repository records via the dspace api
+Scripts for ingesting and updating repository records via the dspace api. Written with Claude Sonnet 5 through 5.5 Medium. Still a work in progress.
 
 ## Required 
 
